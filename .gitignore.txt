@@ -1,0 +1,21 @@
+# Environment
+.env
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Logs
+*.log
+
+# Cache & temp
+/cache
+/tmp
+
+# IDE & Editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
